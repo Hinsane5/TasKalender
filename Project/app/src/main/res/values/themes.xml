@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.TechTest" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">#2B2A3B</item>
+        <item name="colorPrimaryVariant">#2D2E42</item>
+        <item name="android:statusBarColor">@color/green</item>
+        <item name="colorControlActivated">@color/white_soft</item>
+        <item name="colorOutline">@color/light_grey</item>
+
+    </style>
+
+    <style name="Theme.TechTest" parent="Base.Theme.TechTest" />
+
+    <style name="Theme.TechTest.Splash" parent="Theme.SplashScreen">
+        <!-- Background splash -->
+        <item name="windowSplashScreenBackground">@color/light_grey</item>
+
+        <!-- Logo atau ikon yang muncul di splash -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher</item>
+
+        <!-- Setelah splash selesai, pakai tema utama -->
+        <item name="postSplashScreenTheme">@style/Theme.TechTest</item>
+    </style>
+
+</resources>

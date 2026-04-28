@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:title=""
+        android:id="@+id/ic_home"
+        android:icon="@drawable/ic_home">
+
+    </item>
+
+    <item
+        android:title=""
+        android:id="@+id/ic_money"
+        android:icon="@drawable/ic_money">
+    </item>
+
+    <item
+        android:id="@+id/ic_task"
+        android:icon="@drawable/ic_check_circle"
+        android:title="">
+
+    </item>
+
+    <item
+        android:id="@+id/ic_document"
+        android:icon="@drawable/ic_document"
+        android:title="">
+    </item>
+
+    <item
+        android:id="@+id/ic_profile"
+        android:icon="@drawable/ic_person"
+        android:title="">
+
+    </item>
+
+</menu>
